@@ -1,0 +1,14 @@
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArraySearchDemo\bin\Debug\net10.0\ArraySearchDemo.exe
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArraySearchDemo\bin\Debug\net10.0\ArraySearchDemo.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArraySearchDemo\bin\Debug\net10.0\ArraySearchDemo.runtimeconfig.json
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArraySearchDemo\bin\Debug\net10.0\ArraySearchDemo.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArraySearchDemo\bin\Debug\net10.0\ArraySearchDemo.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArraySearchDemo\obj\Debug\net10.0\ArraySearchDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArraySearchDemo\obj\Debug\net10.0\ArraySearchDemo.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArraySearchDemo\obj\Debug\net10.0\ArraySearchDemo.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArraySearchDemo\obj\Debug\net10.0\ArraySearchDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArraySearchDemo\obj\Debug\net10.0\ArraySearchDemo.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArraySearchDemo\obj\Debug\net10.0\refint\ArraySearchDemo.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArraySearchDemo\obj\Debug\net10.0\ArraySearchDemo.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArraySearchDemo\obj\Debug\net10.0\ArraySearchDemo.genruntimeconfig.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArraySearchDemo\obj\Debug\net10.0\ref\ArraySearchDemo.dll

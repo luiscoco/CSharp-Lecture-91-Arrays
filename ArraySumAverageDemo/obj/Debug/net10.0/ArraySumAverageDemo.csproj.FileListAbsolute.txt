@@ -1,0 +1,14 @@
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArraySumAverageDemo\bin\Debug\net10.0\ArraySumAverageDemo.exe
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArraySumAverageDemo\bin\Debug\net10.0\ArraySumAverageDemo.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArraySumAverageDemo\bin\Debug\net10.0\ArraySumAverageDemo.runtimeconfig.json
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArraySumAverageDemo\bin\Debug\net10.0\ArraySumAverageDemo.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArraySumAverageDemo\bin\Debug\net10.0\ArraySumAverageDemo.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArraySumAverageDemo\obj\Debug\net10.0\ArraySumAverageDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArraySumAverageDemo\obj\Debug\net10.0\ArraySumAverageDemo.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArraySumAverageDemo\obj\Debug\net10.0\ArraySumAverageDemo.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArraySumAverageDemo\obj\Debug\net10.0\ArraySumAverageDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArraySumAverageDemo\obj\Debug\net10.0\ArraySumAverageDemo.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArraySumAverageDemo\obj\Debug\net10.0\refint\ArraySumAverageDemo.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArraySumAverageDemo\obj\Debug\net10.0\ArraySumAverageDemo.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArraySumAverageDemo\obj\Debug\net10.0\ArraySumAverageDemo.genruntimeconfig.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArraySumAverageDemo\obj\Debug\net10.0\ref\ArraySumAverageDemo.dll

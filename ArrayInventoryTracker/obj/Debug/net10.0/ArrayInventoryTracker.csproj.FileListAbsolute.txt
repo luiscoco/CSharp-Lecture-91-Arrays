@@ -1,0 +1,14 @@
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayInventoryTracker\bin\Debug\net10.0\ArrayInventoryTracker.exe
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayInventoryTracker\bin\Debug\net10.0\ArrayInventoryTracker.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayInventoryTracker\bin\Debug\net10.0\ArrayInventoryTracker.runtimeconfig.json
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayInventoryTracker\bin\Debug\net10.0\ArrayInventoryTracker.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayInventoryTracker\bin\Debug\net10.0\ArrayInventoryTracker.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayInventoryTracker\obj\Debug\net10.0\ArrayInventoryTracker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayInventoryTracker\obj\Debug\net10.0\ArrayInventoryTracker.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayInventoryTracker\obj\Debug\net10.0\ArrayInventoryTracker.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayInventoryTracker\obj\Debug\net10.0\ArrayInventoryTracker.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayInventoryTracker\obj\Debug\net10.0\ArrayInventoryTracker.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayInventoryTracker\obj\Debug\net10.0\refint\ArrayInventoryTracker.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayInventoryTracker\obj\Debug\net10.0\ArrayInventoryTracker.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayInventoryTracker\obj\Debug\net10.0\ArrayInventoryTracker.genruntimeconfig.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayInventoryTracker\obj\Debug\net10.0\ref\ArrayInventoryTracker.dll

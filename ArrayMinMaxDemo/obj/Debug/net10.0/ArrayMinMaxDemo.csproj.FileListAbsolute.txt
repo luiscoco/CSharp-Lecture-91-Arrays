@@ -1,0 +1,14 @@
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayMinMaxDemo\bin\Debug\net10.0\ArrayMinMaxDemo.exe
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayMinMaxDemo\bin\Debug\net10.0\ArrayMinMaxDemo.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayMinMaxDemo\bin\Debug\net10.0\ArrayMinMaxDemo.runtimeconfig.json
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayMinMaxDemo\bin\Debug\net10.0\ArrayMinMaxDemo.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayMinMaxDemo\bin\Debug\net10.0\ArrayMinMaxDemo.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayMinMaxDemo\obj\Debug\net10.0\ArrayMinMaxDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayMinMaxDemo\obj\Debug\net10.0\ArrayMinMaxDemo.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayMinMaxDemo\obj\Debug\net10.0\ArrayMinMaxDemo.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayMinMaxDemo\obj\Debug\net10.0\ArrayMinMaxDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayMinMaxDemo\obj\Debug\net10.0\ArrayMinMaxDemo.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayMinMaxDemo\obj\Debug\net10.0\refint\ArrayMinMaxDemo.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayMinMaxDemo\obj\Debug\net10.0\ArrayMinMaxDemo.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayMinMaxDemo\obj\Debug\net10.0\ArrayMinMaxDemo.genruntimeconfig.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayMinMaxDemo\obj\Debug\net10.0\ref\ArrayMinMaxDemo.dll

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "ArrayTemperatureRecorder/1.0.0": {
+        "runtime": {
+          "ArrayTemperatureRecorder.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ArrayTemperatureRecorder/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

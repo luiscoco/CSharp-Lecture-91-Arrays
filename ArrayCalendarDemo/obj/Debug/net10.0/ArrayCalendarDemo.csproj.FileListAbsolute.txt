@@ -1,0 +1,14 @@
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayCalendarDemo\bin\Debug\net10.0\ArrayCalendarDemo.exe
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayCalendarDemo\bin\Debug\net10.0\ArrayCalendarDemo.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayCalendarDemo\bin\Debug\net10.0\ArrayCalendarDemo.runtimeconfig.json
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayCalendarDemo\bin\Debug\net10.0\ArrayCalendarDemo.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayCalendarDemo\bin\Debug\net10.0\ArrayCalendarDemo.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayCalendarDemo\obj\Debug\net10.0\ArrayCalendarDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayCalendarDemo\obj\Debug\net10.0\ArrayCalendarDemo.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayCalendarDemo\obj\Debug\net10.0\ArrayCalendarDemo.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayCalendarDemo\obj\Debug\net10.0\ArrayCalendarDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayCalendarDemo\obj\Debug\net10.0\ArrayCalendarDemo.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayCalendarDemo\obj\Debug\net10.0\refint\ArrayCalendarDemo.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayCalendarDemo\obj\Debug\net10.0\ArrayCalendarDemo.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayCalendarDemo\obj\Debug\net10.0\ArrayCalendarDemo.genruntimeconfig.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayCalendarDemo\obj\Debug\net10.0\ref\ArrayCalendarDemo.dll

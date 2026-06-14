@@ -1,0 +1,14 @@
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayInitializationDemo\bin\Debug\net10.0\ArrayInitializationDemo.exe
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayInitializationDemo\bin\Debug\net10.0\ArrayInitializationDemo.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayInitializationDemo\bin\Debug\net10.0\ArrayInitializationDemo.runtimeconfig.json
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayInitializationDemo\bin\Debug\net10.0\ArrayInitializationDemo.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayInitializationDemo\bin\Debug\net10.0\ArrayInitializationDemo.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayInitializationDemo\obj\Debug\net10.0\ArrayInitializationDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayInitializationDemo\obj\Debug\net10.0\ArrayInitializationDemo.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayInitializationDemo\obj\Debug\net10.0\ArrayInitializationDemo.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayInitializationDemo\obj\Debug\net10.0\ArrayInitializationDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayInitializationDemo\obj\Debug\net10.0\ArrayInitializationDemo.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayInitializationDemo\obj\Debug\net10.0\refint\ArrayInitializationDemo.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayInitializationDemo\obj\Debug\net10.0\ArrayInitializationDemo.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayInitializationDemo\obj\Debug\net10.0\ArrayInitializationDemo.genruntimeconfig.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayInitializationDemo\obj\Debug\net10.0\ref\ArrayInitializationDemo.dll

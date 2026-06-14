@@ -1,0 +1,14 @@
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayQuizChecker\bin\Debug\net10.0\ArrayQuizChecker.exe
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayQuizChecker\bin\Debug\net10.0\ArrayQuizChecker.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayQuizChecker\bin\Debug\net10.0\ArrayQuizChecker.runtimeconfig.json
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayQuizChecker\bin\Debug\net10.0\ArrayQuizChecker.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayQuizChecker\bin\Debug\net10.0\ArrayQuizChecker.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayQuizChecker\obj\Debug\net10.0\ArrayQuizChecker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayQuizChecker\obj\Debug\net10.0\ArrayQuizChecker.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayQuizChecker\obj\Debug\net10.0\ArrayQuizChecker.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayQuizChecker\obj\Debug\net10.0\ArrayQuizChecker.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayQuizChecker\obj\Debug\net10.0\ArrayQuizChecker.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayQuizChecker\obj\Debug\net10.0\refint\ArrayQuizChecker.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayQuizChecker\obj\Debug\net10.0\ArrayQuizChecker.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayQuizChecker\obj\Debug\net10.0\ArrayQuizChecker.genruntimeconfig.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayQuizChecker\obj\Debug\net10.0\ref\ArrayQuizChecker.dll

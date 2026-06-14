@@ -1,0 +1,14 @@
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayIndexSafetyDemo\bin\Debug\net10.0\ArrayIndexSafetyDemo.exe
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayIndexSafetyDemo\bin\Debug\net10.0\ArrayIndexSafetyDemo.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayIndexSafetyDemo\bin\Debug\net10.0\ArrayIndexSafetyDemo.runtimeconfig.json
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayIndexSafetyDemo\bin\Debug\net10.0\ArrayIndexSafetyDemo.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayIndexSafetyDemo\bin\Debug\net10.0\ArrayIndexSafetyDemo.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayIndexSafetyDemo\obj\Debug\net10.0\ArrayIndexSafetyDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayIndexSafetyDemo\obj\Debug\net10.0\ArrayIndexSafetyDemo.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayIndexSafetyDemo\obj\Debug\net10.0\ArrayIndexSafetyDemo.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayIndexSafetyDemo\obj\Debug\net10.0\ArrayIndexSafetyDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayIndexSafetyDemo\obj\Debug\net10.0\ArrayIndexSafetyDemo.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayIndexSafetyDemo\obj\Debug\net10.0\refint\ArrayIndexSafetyDemo.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayIndexSafetyDemo\obj\Debug\net10.0\ArrayIndexSafetyDemo.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayIndexSafetyDemo\obj\Debug\net10.0\ArrayIndexSafetyDemo.genruntimeconfig.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayIndexSafetyDemo\obj\Debug\net10.0\ref\ArrayIndexSafetyDemo.dll

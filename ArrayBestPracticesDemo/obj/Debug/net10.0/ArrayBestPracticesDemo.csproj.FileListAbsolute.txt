@@ -1,0 +1,14 @@
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayBestPracticesDemo\bin\Debug\net10.0\ArrayBestPracticesDemo.exe
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayBestPracticesDemo\bin\Debug\net10.0\ArrayBestPracticesDemo.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayBestPracticesDemo\bin\Debug\net10.0\ArrayBestPracticesDemo.runtimeconfig.json
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayBestPracticesDemo\bin\Debug\net10.0\ArrayBestPracticesDemo.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayBestPracticesDemo\bin\Debug\net10.0\ArrayBestPracticesDemo.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayBestPracticesDemo\obj\Debug\net10.0\ArrayBestPracticesDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayBestPracticesDemo\obj\Debug\net10.0\ArrayBestPracticesDemo.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayBestPracticesDemo\obj\Debug\net10.0\ArrayBestPracticesDemo.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayBestPracticesDemo\obj\Debug\net10.0\ArrayBestPracticesDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayBestPracticesDemo\obj\Debug\net10.0\ArrayBestPracticesDemo.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayBestPracticesDemo\obj\Debug\net10.0\refint\ArrayBestPracticesDemo.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayBestPracticesDemo\obj\Debug\net10.0\ArrayBestPracticesDemo.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayBestPracticesDemo\obj\Debug\net10.0\ArrayBestPracticesDemo.genruntimeconfig.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayBestPracticesDemo\obj\Debug\net10.0\ref\ArrayBestPracticesDemo.dll

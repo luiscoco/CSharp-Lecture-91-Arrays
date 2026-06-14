@@ -1,0 +1,14 @@
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayLoopReadDemo\bin\Debug\net10.0\ArrayLoopReadDemo.exe
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayLoopReadDemo\bin\Debug\net10.0\ArrayLoopReadDemo.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayLoopReadDemo\bin\Debug\net10.0\ArrayLoopReadDemo.runtimeconfig.json
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayLoopReadDemo\bin\Debug\net10.0\ArrayLoopReadDemo.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayLoopReadDemo\bin\Debug\net10.0\ArrayLoopReadDemo.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayLoopReadDemo\obj\Debug\net10.0\ArrayLoopReadDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayLoopReadDemo\obj\Debug\net10.0\ArrayLoopReadDemo.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayLoopReadDemo\obj\Debug\net10.0\ArrayLoopReadDemo.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayLoopReadDemo\obj\Debug\net10.0\ArrayLoopReadDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayLoopReadDemo\obj\Debug\net10.0\ArrayLoopReadDemo.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayLoopReadDemo\obj\Debug\net10.0\refint\ArrayLoopReadDemo.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayLoopReadDemo\obj\Debug\net10.0\ArrayLoopReadDemo.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayLoopReadDemo\obj\Debug\net10.0\ArrayLoopReadDemo.genruntimeconfig.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayLoopReadDemo\obj\Debug\net10.0\ref\ArrayLoopReadDemo.dll

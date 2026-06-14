@@ -1,0 +1,14 @@
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayEvenOddCounterDemo\bin\Debug\net10.0\ArrayEvenOddCounterDemo.exe
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayEvenOddCounterDemo\bin\Debug\net10.0\ArrayEvenOddCounterDemo.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayEvenOddCounterDemo\bin\Debug\net10.0\ArrayEvenOddCounterDemo.runtimeconfig.json
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayEvenOddCounterDemo\bin\Debug\net10.0\ArrayEvenOddCounterDemo.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayEvenOddCounterDemo\bin\Debug\net10.0\ArrayEvenOddCounterDemo.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayEvenOddCounterDemo\obj\Debug\net10.0\ArrayEvenOddCounterDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayEvenOddCounterDemo\obj\Debug\net10.0\ArrayEvenOddCounterDemo.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayEvenOddCounterDemo\obj\Debug\net10.0\ArrayEvenOddCounterDemo.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayEvenOddCounterDemo\obj\Debug\net10.0\ArrayEvenOddCounterDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayEvenOddCounterDemo\obj\Debug\net10.0\ArrayEvenOddCounterDemo.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayEvenOddCounterDemo\obj\Debug\net10.0\refint\ArrayEvenOddCounterDemo.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayEvenOddCounterDemo\obj\Debug\net10.0\ArrayEvenOddCounterDemo.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayEvenOddCounterDemo\obj\Debug\net10.0\ArrayEvenOddCounterDemo.genruntimeconfig.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayEvenOddCounterDemo\obj\Debug\net10.0\ref\ArrayEvenOddCounterDemo.dll

@@ -1,0 +1,14 @@
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayGuidedLearningProject\bin\Debug\net10.0\ArrayGuidedLearningProject.exe
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayGuidedLearningProject\bin\Debug\net10.0\ArrayGuidedLearningProject.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayGuidedLearningProject\bin\Debug\net10.0\ArrayGuidedLearningProject.runtimeconfig.json
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayGuidedLearningProject\bin\Debug\net10.0\ArrayGuidedLearningProject.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayGuidedLearningProject\bin\Debug\net10.0\ArrayGuidedLearningProject.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayGuidedLearningProject\obj\Debug\net10.0\ArrayGuidedLearningProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayGuidedLearningProject\obj\Debug\net10.0\ArrayGuidedLearningProject.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayGuidedLearningProject\obj\Debug\net10.0\ArrayGuidedLearningProject.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayGuidedLearningProject\obj\Debug\net10.0\ArrayGuidedLearningProject.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayGuidedLearningProject\obj\Debug\net10.0\ArrayGuidedLearningProject.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayGuidedLearningProject\obj\Debug\net10.0\refint\ArrayGuidedLearningProject.dll
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayGuidedLearningProject\obj\Debug\net10.0\ArrayGuidedLearningProject.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayGuidedLearningProject\obj\Debug\net10.0\ArrayGuidedLearningProject.genruntimeconfig.cache
+C:\Learn C#\4. Practice Prompts\Lecture 91 Arrays\ArrayGuidedLearningProject\obj\Debug\net10.0\ref\ArrayGuidedLearningProject.dll
